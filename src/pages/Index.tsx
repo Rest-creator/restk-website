@@ -1,11 +1,11 @@
 import { HeroSection } from '@/components/hero/HeroSection';
-import { CompanyOverview } from '@/components/sections/CompanyOverview';
+import { MarketingContent } from '@/components/sections/MarketingContent';
 
 const Index = () => {
   return (
     <main className="min-h-screen">
       <HeroSection />
-      <CompanyOverview />
+      <MarketingContent />
     </main>
   );
 };
