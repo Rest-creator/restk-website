@@ -3,6 +3,8 @@ import { OrbitControls, PerspectiveCamera } from '@react-three/drei';
 import { Suspense } from 'react';
 import { AnimatedCube } from './AnimatedCube';
 import { ParticleField } from './ParticleField';
+import { PlanetWithR } from './PlanetWithR';
+import { EnvironmentCycle } from './EnvironmentCycle';
 
 const Lights = () => {
   return (
@@ -33,12 +35,16 @@ export const Scene = () => {
         }}
         dpr={[1, 2]}
       >
-        <PerspectiveCamera makeDefault position={[0, 0, 10]} fov={50} />
+        <PerspectiveCamera makeDefault position={[0, 0, 12]} fov={50} />
         <color attach="background" args={['#0a1628']} />
         
         <Suspense fallback={null}>
           <Lights />
-          <group position={[2, -0.5, 0]}>
+          <EnvironmentCycle />
+          <group position={[-3.5, 0, 0]} scale={1.2}>
+            <PlanetWithR />
+          </group>
+          <group position={[3, -0.3, 0]} scale={0.9}>
             <AnimatedCube />
           </group>
           <ParticleField />
@@ -53,8 +59,7 @@ export const Scene = () => {
           minPolarAngle={Math.PI / 3}
         />
         
-        {/* Fog for depth */}
-        <fog attach="fog" args={['#0a1628', 12, 45]} />
+        <fog attach="fog" args={['#0a1628', 15, 50]} />
       </Canvas>
     </div>
   );
