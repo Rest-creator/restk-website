@@ -57,6 +57,17 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // RESTK Custom Colors
+        restk: {
+          blue: "hsl(var(--restk-blue))",
+          dark: "hsl(var(--restk-dark))",
+          accent: "hsl(var(--restk-accent))",
+          glow: "hsl(var(--restk-glow))",
+        },
+      },
+      fontFamily: {
+        heading: ["'Exo 2'", "sans-serif"],
+        body: ["'Manrope'", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -65,25 +76,30 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        "cube-rotate": {
+          "0%": { transform: "rotateX(0deg) rotateY(0deg)" },
+          "25%": { transform: "rotateX(90deg) rotateY(90deg)" },
+          "50%": { transform: "rotateX(180deg) rotateY(180deg)" },
+          "75%": { transform: "rotateX(270deg) rotateY(270deg)" },
+          "100%": { transform: "rotateX(360deg) rotateY(360deg)" },
+        },
+        shimmer: {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "cube-rotate": "cube-rotate 20s linear infinite",
+        shimmer: "shimmer 3s linear infinite",
       },
     },
   },
