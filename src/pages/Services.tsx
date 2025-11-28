@@ -70,8 +70,8 @@ const Services = () => {
       
       {/* Hero Section */}
       <section className="pt-32 pb-20 px-6 md:px-12 lg:px-20 bg-hero-gradient">
-        <div className="max-w-6xl mx-auto text-center">
-          <h1 className="font-heading font-bold text-4xl md:text-5xl lg:text-6xl text-foreground mb-6">
+        <div className="max-w-6xl mx-auto text-center animate-fade-in">
+          <h1 className="font-heading font-bold text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 animate-scale-in">
             Our <span className="text-primary">Services</span>
           </h1>
           <p className="font-body text-lg md:text-xl text-foreground/80 max-w-3xl mx-auto mb-8">
@@ -80,7 +80,7 @@ const Services = () => {
           </p>
           <Link
             to="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-heading font-semibold rounded-lg hover:bg-primary/90 transition-colors shadow-glow"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-heading font-semibold rounded-lg hover:bg-primary/90 hover:scale-105 transition-all shadow-glow"
           >
             Request a Quote <ArrowRight className="w-5 h-5" />
           </Link>
@@ -98,10 +98,14 @@ const Services = () => {
           </p>
           
           <div className="grid lg:grid-cols-3 gap-8">
-            {services.map(({ icon: Icon, title, subtitle, description, features, revenue }) => (
-              <div key={title} className="glass-card p-8 hover:bg-accent/20 transition-all group">
+            {services.map(({ icon: Icon, title, subtitle, description, features, revenue }, index) => (
+              <div 
+                key={title} 
+                className="glass-card p-8 hover:bg-accent/20 transition-all group hover-scale animate-fade-in"
+                style={{ animationDelay: `${index * 0.2}s` }}
+              >
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center group-hover:bg-primary/30 transition-colors">
+                  <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center group-hover:bg-primary/40 transition-all group-hover:scale-110">
                     <Icon className="w-7 h-7 text-primary" />
                   </div>
                   <span className="font-heading font-bold text-2xl text-primary">{revenue}</span>
@@ -133,8 +137,12 @@ const Services = () => {
           </h2>
           
           <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-6">
-            {additionalServices.map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="glass-card p-6 text-center hover:bg-accent/30 transition-colors">
+            {additionalServices.map(({ icon: Icon, title, desc }, index) => (
+              <div 
+                key={title} 
+                className="glass-card p-6 text-center hover:bg-accent/30 transition-all hover-scale animate-fade-in"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
                 <Icon className="w-10 h-10 text-primary mx-auto mb-4" />
                 <h3 className="font-heading font-semibold text-foreground mb-2">{title}</h3>
                 <p className="font-body text-xs text-muted-foreground">{desc}</p>
@@ -157,9 +165,13 @@ const Services = () => {
               { step: '02', title: 'Design', desc: 'Architect solutions aligned with your goals' },
               { step: '03', title: 'Develop', desc: 'Build with precision and quality at every step' },
               { step: '04', title: 'Deliver', desc: 'Deploy, optimize, and measure impact' },
-            ].map(({ step, title, desc }) => (
-              <div key={step} className="text-center">
-                <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary flex items-center justify-center">
+            ].map(({ step, title, desc }, index) => (
+              <div 
+                key={step} 
+                className="text-center animate-fade-in hover-scale"
+                style={{ animationDelay: `${index * 0.15}s` }}
+              >
+                <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary flex items-center justify-center hover:scale-110 transition-transform">
                   <span className="font-heading font-bold text-xl text-primary-foreground">{step}</span>
                 </div>
                 <h3 className="font-heading font-semibold text-lg text-foreground mb-2">{title}</h3>
@@ -172,7 +184,7 @@ const Services = () => {
 
       {/* CTA */}
       <section className="section-padding bg-primary">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-4xl mx-auto text-center animate-fade-in">
           <h2 className="font-heading font-bold text-3xl md:text-4xl text-primary-foreground mb-6">
             Let's Build Something Intelligent Together
           </h2>
@@ -182,7 +194,7 @@ const Services = () => {
           </p>
           <Link
             to="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-secondary text-secondary-foreground font-heading font-semibold rounded-lg hover:bg-secondary/90 transition-colors"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-secondary text-secondary-foreground font-heading font-semibold rounded-lg hover:bg-secondary/90 hover:scale-105 transition-all"
           >
             Start Your Clarity Audit <ArrowRight className="w-5 h-5" />
           </Link>
