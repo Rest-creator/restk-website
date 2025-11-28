@@ -34,11 +34,11 @@ const MiniCube = ({ position, delay }: MiniCubeProps) => {
     <mesh ref={meshRef} position={position}>
       <boxGeometry args={[0.9, 0.9, 0.9]} />
       <meshStandardMaterial
-        color="#0D1A3B"
-        metalness={0.8}
-        roughness={0.2}
-        emissive="#1C2F5C"
-        emissiveIntensity={0.3}
+        color="#1C2F5C"
+        metalness={0.9}
+        roughness={0.1}
+        emissive="#2277B1"
+        emissiveIntensity={0.8}
       />
     </mesh>
   );
@@ -51,7 +51,7 @@ const EdgeGlow = ({ position }: { position: [number, number, number] }) => {
       <meshBasicMaterial
         color="#2277B1"
         transparent
-        opacity={0.1}
+        opacity={0.4}
         wireframe
       />
     </mesh>
@@ -102,7 +102,7 @@ export const AnimatedCube = () => {
       ))}
       
       {/* Central glow */}
-      <pointLight position={[0, 0, 0]} color="#2277B1" intensity={2} distance={5} />
+      <pointLight position={[0, 0, 0]} color="#2277B1" intensity={3} distance={6} />
     </group>
   );
 };
