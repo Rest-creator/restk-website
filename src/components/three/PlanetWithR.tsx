@@ -1,7 +1,6 @@
 import { useRef, useMemo } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
-import { Text } from '@react-three/drei';
 
 const StarField = ({ count = 100 }: { count?: number }) => {
   const points = useMemo(() => {
@@ -59,22 +58,22 @@ const OrbitingR = () => {
   return (
     <group ref={groupRef}>
       <group ref={rRef} position={[1.8, 0, 0]}>
-        <Text
-          font="/fonts/exo2-bold.woff"
-          fontSize={0.6}
-          color="#2277B1"
-          anchorX="center"
-          anchorY="middle"
-        >
-          R
+        {/* R represented as a glowing sphere with ring */}
+        <mesh>
+          <torusGeometry args={[0.25, 0.08, 16, 32]} />
           <meshStandardMaterial
             color="#2277B1"
             emissive="#2277B1"
-            emissiveIntensity={0.5}
-            metalness={0.8}
-            roughness={0.2}
+            emissiveIntensity={0.8}
+            metalness={0.9}
+            roughness={0.1}
           />
-        </Text>
+        </mesh>
+        {/* Inner glow */}
+        <mesh>
+          <sphereGeometry args={[0.15, 16, 16]} />
+          <meshBasicMaterial color="#2277B1" transparent opacity={0.8} />
+        </mesh>
         {/* Glow behind R */}
         <mesh position={[0, 0, -0.1]}>
           <circleGeometry args={[0.4, 32]} />
