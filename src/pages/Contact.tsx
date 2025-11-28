@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Navigation } from '@/components/navigation/Navigation';
-import { Mail, Phone, MapPin, Send, Clock, Linkedin, Twitter } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Clock, Instagram, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -43,7 +43,7 @@ const Contact = () => {
       
       {/* Hero Section */}
       <section className="pt-32 pb-20 px-6 md:px-12 lg:px-20 bg-hero-gradient">
-        <div className="max-w-6xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center animate-fade-in">
           <h1 className="font-heading font-bold text-4xl md:text-5xl lg:text-6xl text-foreground mb-6">
             Get In <span className="text-primary">Touch</span>
           </h1>
@@ -58,7 +58,7 @@ const Contact = () => {
       <section className="section-padding">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12">
           {/* Contact Form */}
-          <div className="glass-card p-8">
+          <div className="glass-card p-8 animate-fade-in hover-scale">
             <h2 className="font-heading font-bold text-2xl text-foreground mb-6">
               Send Us a Message
             </h2>
@@ -157,8 +157,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-heading font-semibold text-foreground">Email</h3>
-                    <a href="mailto:info@restk.co.zw" className="font-body text-muted-foreground hover:text-primary transition-colors">
-                      info@restk.co.zw
+                    <a href="mailto:restk.solutions@gmail.com" className="font-body text-muted-foreground hover:text-primary transition-colors">
+                      restk.solutions@gmail.com
                     </a>
                   </div>
                 </div>
@@ -204,22 +204,26 @@ const Contact = () => {
             </div>
 
             {/* Social Links */}
-            <div className="glass-card p-6">
+            <div className="glass-card p-6 animate-fade-in">
               <h3 className="font-heading font-semibold text-foreground mb-4">Connect With Us</h3>
               <div className="flex gap-4">
                 <a 
-                  href="#" 
-                  className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center hover:bg-primary/30 transition-colors"
-                  aria-label="LinkedIn"
+                  href="https://wa.me/263774095586" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center hover:bg-primary hover:scale-110 transition-all hover-scale group"
+                  aria-label="WhatsApp"
                 >
-                  <Linkedin className="w-5 h-5 text-primary" />
+                  <MessageCircle className="w-6 h-6 text-primary group-hover:text-primary-foreground" />
                 </a>
                 <a 
-                  href="#" 
-                  className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center hover:bg-primary/30 transition-colors"
-                  aria-label="Twitter"
+                  href="https://www.instagram.com/restk_solutions?igsh=NGh5dHpweGFxb2xq" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center hover:bg-primary hover:scale-110 transition-all hover-scale group"
+                  aria-label="Instagram"
                 >
-                  <Twitter className="w-5 h-5 text-primary" />
+                  <Instagram className="w-6 h-6 text-primary group-hover:text-primary-foreground" />
                 </a>
               </div>
             </div>
