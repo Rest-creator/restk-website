@@ -3,7 +3,6 @@ import { OrbitControls, PerspectiveCamera } from '@react-three/drei';
 import { Suspense } from 'react';
 import { AnimatedCube } from './AnimatedCube';
 import { ParticleField } from './ParticleField';
-import { PlanetWithR } from './PlanetWithR';
 import { EnvironmentCycle } from './EnvironmentCycle';
 
 const Lights = () => {
@@ -41,10 +40,7 @@ export const Scene = () => {
         <Suspense fallback={null}>
           <Lights />
           <EnvironmentCycle />
-          <group position={[-3.5, 0, 0]} scale={1.2}>
-            <PlanetWithR />
-          </group>
-          <group position={[3, -0.3, 0]} scale={0.9}>
+          <group position={[0, 0, 0]} scale={1.2}>
             <AnimatedCube />
           </group>
           <ParticleField />
