@@ -1,4 +1,6 @@
 import { Navigation } from '@/components/navigation/Navigation';
+import { Footer } from '@/components/shared/Footer';
+import { FloatingContact } from '@/components/shared/FloatingContact';
 import { ArrowRight, Award, Users, Target, Lightbulb, Globe, Rocket } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -122,14 +124,8 @@ const About = () => {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="py-8 px-6 bg-secondary border-t border-border">
-        <div className="max-w-6xl mx-auto text-center">
-          <p className="font-body text-sm text-muted-foreground">
-            © {new Date().getFullYear()} RESTK Solutions Pvt Ltd. All rights reserved.
-          </p>
-        </div>
-      </footer>
+      <Footer />
+      <FloatingContact />
     </main>
   );
 };
