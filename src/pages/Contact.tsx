@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { Navigation } from '@/components/navigation/Navigation';
+import { Footer } from '@/components/shared/Footer';
+import { FloatingContact } from '@/components/shared/FloatingContact';
 import { Mail, Phone, MapPin, Send, Clock, Instagram, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -240,14 +242,8 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="py-8 px-6 bg-secondary border-t border-border">
-        <div className="max-w-6xl mx-auto text-center">
-          <p className="font-body text-sm text-muted-foreground">
-            © {new Date().getFullYear()} RESTK Solutions Pvt Ltd. All rights reserved.
-          </p>
-        </div>
-      </footer>
+      <Footer />
+      <FloatingContact />
     </main>
   );
 };
