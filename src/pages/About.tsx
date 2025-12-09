@@ -50,7 +50,7 @@ const About = () => {
       </section>
 
       {/* What RESTK Stands For */}
-      <section className="section-padding bg-secondary relative">
+      <section className="section-padding bg-hero-gradient relative">
         <motion.div 
           className="absolute inset-0 overflow-hidden pointer-events-none"
           initial={{ opacity: 0 }}
@@ -136,7 +136,7 @@ const About = () => {
       </section>
 
       {/* Core Values */}
-      <section className="section-padding bg-primary relative overflow-hidden">
+      <section className="section-padding bg-hero-gradient relative overflow-hidden">
         <motion.div 
           className="absolute inset-0 pointer-events-none"
           initial={{ opacity: 0 }}

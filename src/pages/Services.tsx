@@ -198,7 +198,7 @@ const Services = () => {
       </section>
 
       {/* Additional Services */}
-      <section className="section-padding bg-secondary relative overflow-hidden">
+      <section className="section-padding bg-hero-gradient relative overflow-hidden">
         <FloatingElement yOffset={20} duration={5} className="absolute top-20 left-10 w-36 h-36 bg-primary/5 rounded-full blur-2xl pointer-events-none" />
         
         <div className="max-w-6xl mx-auto relative z-10">
@@ -277,7 +277,7 @@ const Services = () => {
       </section>
 
       {/* CTA */}
-      <section className="section-padding bg-primary relative overflow-hidden">
+      <section className="section-padding bg-hero-gradient relative overflow-hidden">
         <FloatingElement yOffset={15} duration={4} className="absolute top-10 left-1/4 w-24 h-24 bg-secondary/10 rounded-full blur-2xl pointer-events-none" />
         <FloatingElement yOffset={20} duration={5} className="absolute bottom-10 right-1/4 w-32 h-32 bg-secondary/10 rounded-full blur-2xl pointer-events-none" />
         
