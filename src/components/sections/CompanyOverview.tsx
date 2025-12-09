@@ -20,7 +20,7 @@ const revenueStreams = [
 
 export const CompanyOverview = () => {
   return (
-    <section id="company-overview" className="bg-primary text-primary-foreground">
+    <section id="company-overview" className="bg-hero-gradient text-foreground">
       {/* Header */}
       <div className="section-padding">
         <div className="max-w-6xl mx-auto">
@@ -37,7 +37,7 @@ export const CompanyOverview = () => {
       </div>
 
       {/* What RESTK Stands For */}
-      <div className="section-padding bg-secondary/20">
+      <div className="section-padding bg-hero-gradient">
         <div className="max-w-6xl mx-auto">
           <h3 className="font-heading font-semibold text-2xl md:text-3xl mb-8 text-center">
             What RESTK Stands For
@@ -100,7 +100,7 @@ export const CompanyOverview = () => {
       </div>
 
       {/* Core Values */}
-      <div className="section-padding bg-secondary/20">
+      <div className="section-padding bg-hero-gradient">
         <div className="max-w-6xl mx-auto">
           <h3 className="font-heading font-semibold text-2xl md:text-3xl mb-10 text-center">
             Core Values
@@ -145,7 +145,7 @@ export const CompanyOverview = () => {
       </div>
 
       {/* Social Impact */}
-      <div className="section-padding bg-secondary/20">
+      <div className="section-padding bg-hero-gradient">
         <div className="max-w-6xl mx-auto">
           <h3 className="font-heading font-semibold text-2xl md:text-3xl mb-10 text-center">
             Social Impact & Sustainability
@@ -174,7 +174,7 @@ export const CompanyOverview = () => {
       </div>
 
       {/* Footer */}
-      <footer className="section-padding border-t border-primary-foreground/20">
+      <footer className="section-padding border-t border-border/30 bg-hero-gradient">
         <div className="max-w-6xl mx-auto text-center">
           <p className="font-heading text-xl mb-4">RESTK Solutions Pvt Ltd</p>
           <p className="text-primary-foreground/60 font-body text-sm">

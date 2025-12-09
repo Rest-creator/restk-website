@@ -36,9 +36,9 @@ const coreValues = [
 
 export const MarketingContent = () => {
   return (
-    <section id="company-overview" className="bg-background overflow-hidden">
+    <section id="company-overview" className="bg-hero-gradient overflow-hidden">
       {/* Hero Headline Block */}
-      <div className="section-padding bg-primary relative overflow-hidden">
+      <div className="section-padding bg-hero-gradient relative overflow-hidden">
         <motion.div 
           className="absolute inset-0 pointer-events-none"
           initial={{ opacity: 0 }}
@@ -91,7 +91,7 @@ export const MarketingContent = () => {
       </div>
 
       {/* The RESTK Difference */}
-      <div className="section-padding bg-secondary relative overflow-hidden">
+      <div className="section-padding bg-hero-gradient relative overflow-hidden">
         <FloatingElement yOffset={20} duration={7} className="absolute top-40 right-20 w-48 h-48 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
         
         <div className="max-w-6xl mx-auto relative z-10">
@@ -184,7 +184,7 @@ export const MarketingContent = () => {
       </div>
 
       {/* Our Solutions - Maximizing ROI */}
-      <div className="section-padding relative overflow-hidden">
+      <div className="section-padding bg-hero-gradient relative overflow-hidden">
         <FloatingElement yOffset={25} duration={6} className="absolute bottom-40 left-10 w-40 h-40 bg-accent/5 rounded-full blur-3xl pointer-events-none" />
         
         <div className="max-w-6xl mx-auto relative z-10">
@@ -361,7 +361,7 @@ export const MarketingContent = () => {
       </div>
 
       {/* Core Values */}
-      <div className="section-padding bg-secondary relative overflow-hidden">
+      <div className="section-padding bg-hero-gradient relative overflow-hidden">
         <FloatingElement yOffset={20} duration={5} className="absolute top-20 left-20 w-32 h-32 bg-primary/5 rounded-full blur-2xl pointer-events-none" />
         
         <div className="max-w-6xl mx-auto relative z-10">
@@ -395,7 +395,7 @@ export const MarketingContent = () => {
       </div>
 
       {/* Digital Transformation Vision */}
-      <div className="section-padding bg-primary relative overflow-hidden">
+      <div className="section-padding bg-hero-gradient relative overflow-hidden">
         <FloatingElement yOffset={25} duration={6} className="absolute top-10 right-10 w-48 h-48 bg-secondary/10 rounded-full blur-3xl pointer-events-none" />
         <FloatingElement yOffset={20} duration={7} className="absolute bottom-20 left-20 w-40 h-40 bg-secondary/10 rounded-full blur-3xl pointer-events-none" />
         
@@ -492,7 +492,7 @@ export const MarketingContent = () => {
       </div>
 
       {/* Footer */}
-      <footer className="section-padding border-t border-border bg-secondary">
+      <footer className="section-padding border-t border-border/30 bg-hero-gradient">
         <div className="max-w-6xl mx-auto text-center">
           <ScrollReveal>
             <p className="font-heading text-xl text-foreground mb-2">RESTK Solutions Pvt Ltd</p>
