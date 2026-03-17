@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"C:/Users/HP/Pictures/RESTK/restk-digital-lab/WhatsApp Image 2026-03-17 at 13.50.07 \\(1\\).jpeg\" \"C:/Users/HP/Pictures/RESTK/restk-digital-lab/public/team-tino.jpg\")",
+      "Bash(cp \"C:/Users/HP/Pictures/RESTK/restk-digital-lab/WhatsApp Image 2026-03-17 at 13.50.07.jpeg\" \"C:/Users/HP/Pictures/RESTK/restk-digital-lab/public/team-winston.jpg\")",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

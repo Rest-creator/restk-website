@@ -135,6 +135,125 @@ const About = () => {
         </div>
       </section>
 
+      {/* Meet the Team */}
+      <section className="section-padding bg-hero-gradient relative overflow-hidden">
+        <motion.div
+          className="absolute inset-0 pointer-events-none"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+        >
+          <FloatingElement yOffset={20} duration={5} className="absolute top-20 left-10 w-44 h-44 bg-primary/8 rounded-full blur-3xl" />
+          <FloatingElement yOffset={30} duration={7} className="absolute bottom-10 right-20 w-56 h-56 bg-accent/8 rounded-full blur-3xl" />
+        </motion.div>
+
+        <div className="max-w-6xl mx-auto relative z-10">
+          <ScrollReveal>
+            <h2 className="font-heading font-bold text-3xl md:text-4xl text-foreground mb-4 text-center">
+              The Minds Behind <span className="text-primary">RESTK</span>
+            </h2>
+          </ScrollReveal>
+          <ScrollReveal delay={0.1}>
+            <p className="font-body text-lg text-foreground/60 text-center max-w-2xl mx-auto mb-16">
+              Passionate engineers turning bold ideas into intelligent software — from Zimbabwe to the world.
+            </p>
+          </ScrollReveal>
+
+          <div className="grid md:grid-cols-2 gap-10 lg:gap-16">
+            {[
+              {
+                name: 'Tino',
+                handle: 'TINO_SOFTTOUCH',
+                tagline: 'Bringing SoftTouch to Engineering',
+                role: 'Software Engineer & Co-Founder',
+                image: '/team-tino.jpg',
+                bio: 'Tino brings an intuitive, human-centered approach to every system he architects. With a philosophy rooted in precision and elegance, he ensures every line of code serves a purpose.',
+                skills: ['AI & Machine Learning', 'Full-Stack Development', 'System Architecture'],
+              },
+              {
+                name: 'Winston',
+                handle: 'WINSTON_JTHINKER',
+                tagline: "Zimbabwe's Own Technology Sweetheart",
+                role: 'Software Engineer & Co-Founder',
+                image: '/team-winston.jpg',
+                bio: "Winston's deep-thinking approach to problem-solving drives RESTK's innovation engine. He transforms complex data challenges into clear, scalable solutions that businesses can rely on.",
+                skills: ['Big Data Analytics', 'Quantum Computing', 'Strategic Consulting'],
+              },
+            ].map((member, index) => (
+              <ScrollReveal key={member.name} delay={index * 0.2}>
+                <motion.div
+                  className="group relative"
+                  whileHover={{ y: -4 }}
+                  transition={{ type: 'spring', stiffness: 300 }}
+                >
+                  {/* Card */}
+                  <div className="glass-card overflow-hidden">
+                    {/* Image Section */}
+                    <div className="relative h-80 md:h-96 overflow-hidden">
+                      <motion.img
+                        src={member.image}
+                        alt={member.name}
+                        className="w-full h-full object-cover object-top"
+                        whileHover={{ scale: 1.05 }}
+                        transition={{ duration: 0.6, ease: 'easeOut' }}
+                      />
+                      {/* Gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
+
+                      {/* Handle badge */}
+                      <motion.div
+                        className="absolute top-4 right-4 px-3 py-1.5 bg-primary/90 backdrop-blur-sm rounded-full"
+                        initial={{ opacity: 0, x: 20 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ delay: 0.4 + index * 0.2 }}
+                      >
+                        <span className="font-heading font-bold text-xs text-primary-foreground tracking-wider">
+                          {member.handle}
+                        </span>
+                      </motion.div>
+
+                      {/* Name overlay at bottom of image */}
+                      <div className="absolute bottom-0 left-0 right-0 p-6">
+                        <h3 className="font-heading font-bold text-2xl md:text-3xl text-foreground">
+                          {member.name}
+                        </h3>
+                        <p className="font-body text-primary text-sm font-medium mt-1">
+                          {member.role}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Content Section */}
+                    <div className="p-6 pt-4 space-y-4">
+                      <p className="font-heading text-sm italic text-foreground/50">
+                        "{member.tagline}"
+                      </p>
+                      <p className="font-body text-foreground/70 leading-relaxed text-sm">
+                        {member.bio}
+                      </p>
+
+                      {/* Skill tags */}
+                      <div className="flex flex-wrap gap-2 pt-2">
+                        {member.skills.map((skill) => (
+                          <motion.span
+                            key={skill}
+                            className="px-3 py-1 text-xs font-heading font-medium rounded-full border border-primary/30 text-primary/80 bg-primary/5"
+                            whileHover={{ scale: 1.05, borderColor: 'rgba(var(--primary), 0.6)' }}
+                          >
+                            {skill}
+                          </motion.span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </motion.div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Core Values */}
       <section className="section-padding bg-hero-gradient relative overflow-hidden">
         <motion.div 
