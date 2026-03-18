@@ -150,12 +150,12 @@ const About = () => {
         <div className="max-w-6xl mx-auto relative z-10">
           <ScrollReveal>
             <h2 className="font-heading font-bold text-3xl md:text-4xl text-foreground mb-4 text-center">
-              The Minds Behind <span className="text-primary">RESTK</span>
+              The Minds Behind <span className="text-primary">REST-K Solutions</span>
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>
             <p className="font-body text-lg text-foreground/60 text-center max-w-2xl mx-auto mb-16">
-              Passionate engineers turning bold ideas into intelligent software — from Zimbabwe to the world.
+              Passionate team turning bold ideas into intelligent software — from Zimbabwe to the world.
             </p>
           </ScrollReveal>
 
