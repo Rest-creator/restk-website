@@ -159,7 +159,7 @@ const About = () => {
             </p>
           </ScrollReveal>
 
-          <div className="grid md:grid-cols-2 gap-10 lg:gap-16">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
             {[
               {
                 name: 'Tino',
@@ -178,6 +178,24 @@ const About = () => {
                 image: '/team-winston.jpg',
                 bio: "Winston's deep-thinking approach to problem-solving drives RESTK's innovation engine. He transforms complex data challenges into clear, scalable solutions that businesses can rely on.",
                 skills: ['Big Data Analytics', 'Quantum Computing', 'Strategic Consulting'],
+              },
+              {
+                name: 'Nyasha',
+                handle: 'MiSS_NYASHA',
+                tagline: 'Bringing Software, AI and Big Data Analytics Together',
+                role: 'Software Engineer',
+                image: '/team-nyasha.jpg',
+                bio: 'Nyasha helps businesses improve revenue, reduce operating costs and get strategic insights from data. Her expertise in software, AI and big data analytics drives impactful solutions.',
+                skills: ['Software Engineering', 'AI & Big Data', 'Business Analytics'],
+              },
+              {
+                name: 'Mutsa',
+                handle: 'MUTSA_MYRA',
+                tagline: 'Seamless. Timely. Flawless Operations.',
+                role: 'Operations Manager',
+                image: '/team-mutsa.jpg',
+                bio: 'Mutsa ensures seamless, timely and flawless operations across RESTK. Her meticulous approach to project coordination and operational excellence keeps the team running at peak performance.',
+                skills: ['Operations Management', 'Project Coordination', 'Process Optimization'],
               },
             ].map((member, index) => (
               <ScrollReveal key={member.name} delay={index * 0.2}>
