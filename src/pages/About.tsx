@@ -182,7 +182,7 @@ const About = () => {
               {
                 name: 'Nyasha',
                 handle: 'MiSS_NYASHA',
-                tagline: 'Bringing Software, AI and Big Data Analytics Together',
+                tagline: 'Crunching Numbers Whilst Chasing Dreams',
                 role: 'Chartered Accountant (CTA, IAC) & Co-Founder',
                 image: '/team-nyasha.jpg',
                 bio: 'Nyasha is a qualified accountant with CTA and IAC (Initial Assessment of Competence) registered with ICAZ. She helps businesses improve revenue, reduce operating costs and get strategic insights from data.',
